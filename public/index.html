@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Markdown Editor</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <script src="/socket.io/socket.io.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">✦ md<span>live</span></div>
+    <div class="status">
+      <span class="dot" id="statusDot"></span>
+      <span id="statusText">connecting...</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="pane editor-pane">
+      <div class="pane-label">markdown</div>
+      <textarea id="editor" spellcheck="false" placeholder="Пиши Markdown здесь..."></textarea>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="pane preview-pane">
+      <div class="pane-label">preview</div>
+      <div id="preview"></div>
+    </section>
+  </main>
+
+  <script src="client.js"></script>
+</body>
+</html>
